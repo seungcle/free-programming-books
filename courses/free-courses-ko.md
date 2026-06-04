@@ -166,7 +166,7 @@
 
 ### Linux
 
-* [리눅스 및 커널 프로그래밍](http://www.kocw.net/home/search/kemView.do?kemId=1266434) - 최태영
+* [리눅스 및 커널 프로그래밍](https://www.kocw.net/home/search/kemView.do?kemId=1266434) - 최태영
 
 
 ### Machine Learning
@@ -181,9 +181,9 @@
 ### Mathematics
 
 * [2013 2학기 선형대수](https://www.youtube.com/playlist?list=PLSN_PltQeOyjDGSghAf92VhdMBeaLZWR3) - 이상화
-* [수치해석](http://www.kocw.net/home/search/kemView.do?kemId=1297704) - 김상철
+* [수치해석](https://www.kocw.net/home/search/kemView.do?kemId=1297704) - 김상철
 * [수치해석 강의 동영상](https://youtube.com/playlist?list=PLczEhXyH_pUfKl9SPn-9j3K7olfBj5cpl) - 내가 이해한 기계공학 (WIU of Mech)
-* [전산수학1](http://www.kocw.net/home/search/kemView.do?kemId=1296081) - 주재걸
+* [전산수학1](https://www.kocw.net/home/search/kemView.do?kemId=1296081) - 주재걸
 
 
 ### MySQL
@@ -193,13 +193,13 @@
 
 ### Network
 
-* [컴퓨터 네트워크](http://www.kocw.net/home/search/kemView.do?kemId=1319674) - 김종덕
-* [컴퓨터 네트워크](http://www.kocw.net/home/search/kemView.do?kemId=1312397) - 이석복
+* [컴퓨터 네트워크](https://www.kocw.net/home/search/kemView.do?kemId=1319674) - 김종덕
+* [컴퓨터 네트워크](https://www.kocw.net/home/search/kemView.do?kemId=1312397) - 이석복
 
 
 ### Operation System
 
-* [운영체제](http://ocw.kookmin.ac.kr/?course=15329) - 이시윤
+* [운영체제](https://ocw.kookmin.ac.kr/?course=15329) - 이시윤
 
 
 ### PHP
@@ -269,7 +269,7 @@
 
 ### Web Development
 
-* [웹 프로그래밍](http://www.kocw.net/home/search/kemView.do?kemId=1323070)
+* [웹 프로그래밍](https://www.kocw.net/home/search/kemView.do?kemId=1323070)
 * [HTML5&CSS3 기초](https://www.youtube.com/playlist?list=PL9mhQYIlKEhdTdvqzohqVs3RTVHzWPu79) - T 아카데미
 * [Web1-HTML](https://www.opentutorials.org/course/3084) - 생활코딩
 * [Web2-CSS](https://www.opentutorials.org/course/3086) - 생활코딩
